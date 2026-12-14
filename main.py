@@ -10,7 +10,7 @@ import os
 
 LIMIT = 140
 LINE = (
-    "Sorry I'm late — my GPS rerouted me through my own neighborhood like it was showing a tourist around, and honestly, I learned things."
+    "Sorry I'm late — my GPS rerouted me through my own neighborhood like it was showing a tourist around, and honestly, I learned a lot."
 )
 
 
